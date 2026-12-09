@@ -10,7 +10,7 @@ Aplicación web sencilla para gestionar tareas diarias.
 - Diseño responsive con modo oscuro automático
 
 ## Tecnologías
-HTML5, CSS3 y JavaScript (sin librerías)
+HTML5, CSS3 y JavaScript
 
 ## Cómo usarla
 Descarga o clona el repositorio y abre `index.html` en el navegador.
