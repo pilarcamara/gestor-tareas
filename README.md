@@ -16,7 +16,7 @@ HTML5, CSS3 y JavaScript (sin librerías)
 Descarga o clona el repositorio y abre `index.html` en el navegador.
 
 ## Demo
-[Ver demo](https://TU-USUARIO.github.io/gestor-tareas/)
+[Ver demo](https://pilarcamara.github.io/gestor-tareas/)
 
 ## Próximas mejoras
 - Editar tareas
