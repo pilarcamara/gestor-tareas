@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestor de tareas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Mis tareas</h1>
+
+    <!-- Formulario para añadir tareas -->
+    <form id="form">
+      <input id="input" type="text" placeholder="¿Qué tienes que hacer?" maxlength="100" required>
+      <button type="submit">Añadir</button>
+    </form>
+
+    <!-- Filtros -->
+    <div class="filters">
+      <button class="filter active" data-filter="all">Todas</button>
+      <button class="filter" data-filter="pending">Pendientes</button>
+      <button class="filter" data-filter="done">Hechas</button>
+    </div>
+
+    <!-- Lista (la rellena app.js) -->
+    <ul id="list"></ul>
+
+    <footer>
+      <span id="counter"></span>
+      <button id="clear" class="link">Borrar hechas</button>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
